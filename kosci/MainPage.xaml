@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="kosci.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25" BackgroundColor="Beige">
+
+
+            <Label
+                Text="gra w kosci autor:Fabian wisniewski"
+                HorizontalOptions="Center"
+                BackgroundColor="Brown"
+               TextColor="White"
+                FontSize="40"
+                
+               />
+            <Button
+                Text="Rzuc koscmi" 
+                Clicked="OnCounterClicked"
+                HorizontalOptions="Center" 
+                BackgroundColor="Chocolate"
+                 TextColor="White"/>
+            <HorizontalStackLayout WidthRequest="900">
+                <Image
+                Source="pobrane.jpg"
+                HeightRequest="185"
+              
+                 />
+                <Image
+                    Source="pobrane.jpg"
+                    HeightRequest="185"
+                     />
+                <Image
+                  Source="pobrane.jpg"
+                  HeightRequest="185"
+                   />
+                <Image
+            Source="pobrane.jpg"
+            HeightRequest="185"
+              
+                />
+                <Image
+             Source="pobrane.jpg"
+             HeightRequest="185"
+                 />
+            </HorizontalStackLayout>
+            <Label
+                x:Name="wynik1"
+                Text="wynik tego losowania: 0"
+                 HorizontalOptions="Center"
+               />
+            <Label
+               
+             Text="Wynik gry:  0"
+              HorizontalOptions="Center"
+                 />
+            <Button
+        Text="Resetuj wynik" 
+          Clicked="OnCounterClicked1"
+        HorizontalOptions="Center" 
+        BackgroundColor="Chocolate"
+         TextColor="White"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
+
